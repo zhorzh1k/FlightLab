@@ -1,0 +1,20 @@
+body{margin:0;background:#eef3f6;color:#142f45;font:16px system-ui}
+main{max-width:1080px;margin:auto;padding:4vw}
+header{font:bold 13px monospace;letter-spacing:1px;color:#126964}
+span{float:right;background:#ffe7ae;padding:4px 9px;color:#604314}
+h1{font-size:clamp(30px,5vw,52px);letter-spacing:-.045em}
+button,input{background:white;color:inherit;font:inherit;border:1px solid #bbccd6;padding:9px 14px;border-radius:8px}
+button{cursor:pointer;margin:0 5px 6px 0}
+button:hover,button[aria-pressed=true]{background:#143950;color:white}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:14px}
+article{background:white;padding:22px;border-radius:14px;margin:15px 0}
+strong{display:block;font-size:32px;margin-top:9px}
+h2{margin:0 0 14px;font-size:21px}
+.bar{display:flex;align-items:center;gap:12px;margin:12px 0}
+meter{flex:1;width:0;height:26px}
+meter::-webkit-meter-optimum-value{background:#07857a}
+table{width:100%;border-collapse:collapse;text-align:left;white-space:nowrap}
+td,th{padding:10px;border-bottom:1px solid #e0e9ef}
+th,p{color:#526979;font-size:14px}
+.Collision{color:#af3225}.Goal{color:#087466}
+@media(max-width:600px){article{padding:12px}.bar{gap:5px;font-size:13px}span{float:none;display:block;width:fit-content;margin-top:10px}}
