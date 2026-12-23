@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "lighthouse": "^12.8.2",
+    "puppeteer-core": "^24.43.1"
+  }
+}

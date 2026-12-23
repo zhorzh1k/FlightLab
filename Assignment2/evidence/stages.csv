@@ -1,0 +1,7 @@
+Metric,initial,window,optimized
+Rows at mount,3000,13,13
+Rows per edit,3000,13,1
+Mount (ms),132.6,15.8,13.1
+Edit (ms),49.9,1.7,0.4
+DOM elements,27041,160,160
+Heap (MB),12.745,2.784,2.322

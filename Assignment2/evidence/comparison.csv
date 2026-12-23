@@ -1,0 +1,15 @@
+Metric,Initial,Optimized,Reduction
+Rows at mount,3000,13,99.57%
+Rows per edit,3000,1,99.97%
+Mount (ms),132.6,13.1,90.12%
+Edit (ms),49.9,0.4,99.20%
+DOM elements,27041,160,99.41%
+Heap (MB),12.745,2.322,81.78%
+Entry JS (bytes),352964,147869,58.11%
+All JS (bytes),352964,299488,15.15%
+Entry gzip (bytes),118741,48220,59.39%
+First chart (ms),72.1,43.4,39.81%
+FCP (ms),510.468,101.965,80.03%
+LCP (ms),510.468,101.965,80.03%
+Blocking (ms),9.964,0,100.00%
+Performance,100,100,0.00%
